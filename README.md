@@ -70,7 +70,18 @@
 
 ### Media
 
-- **[Improve Django Quality in Production](https://www.youtube.com/watch?v=qWr9jslUqZs)** - Improve Django Quality in Production  
+- **[Improve Django Quality in Production](https://www.youtube.com/watch?v=qWr9jslUqZs)** - Improve Django Quality in Production
+<table>
+  <tr>
+    <td><a href="https://github.com/user-attachments/assets/afe238f0-0763-4bf1-a2c0-2cd002861aef"><img src="https://github.com/user-attachments/assets/afe238f0-0763-4bf1-a2c0-2cd002861aef" width="450"></a></td>
+    <td><a href="https://github.com/user-attachments/assets/cb4b567a-a551-4008-a5f4-3fafd2fe4bc7"><img src="https://github.com/user-attachments/assets/cb4b567a-a551-4008-a5f4-3fafd2fe4bc7" width="450"></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/user-attachments/assets/7e3d555f-97ee-433e-b569-930eef7b1353"><img src="https://github.com/user-attachments/assets/7e3d555f-97ee-433e-b569-930eef7b1353" width="450"></a></td>
+    <td><a href="https://github.com/user-attachments/assets/3ff99ff1-f86f-470d-a746-88fc02c9bfd7"><img src="https://github.com/user-attachments/assets/3ff99ff1-f86f-470d-a746-88fc02c9bfd7" width="450"></a></td>
+  </tr>
+</table>
+
 
 
 ### Philosophy
