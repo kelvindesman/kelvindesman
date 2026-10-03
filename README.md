@@ -24,7 +24,7 @@
 
 > Build products. Grow teams. Share knowledge. A decade across web, backend, and infrastructure — giving back through open source and side projects.
 
-🍭 ![Stealth](https://img.shields.io/badge/-Stealth-111111?style=flat-square)
+🍭 [![LokerDollar](https://img.shields.io/badge/LokerDollar-Remote%20Job%20Intelligence%20%2B%20Automation-111111?style=flat-square)](https://lokerdollar.com) — Remote job intelligence + automation for humans and machines.
 
 ## Current Projects
 
