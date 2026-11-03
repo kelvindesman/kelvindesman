@@ -82,7 +82,38 @@
   </tr>
 </table>
 
+## Teaching & Mentorship Experience
 
+- **Kharisma Bangsa School** — Coding Instructor
+  - Taught coding fundamentals to junior high school students.
+  - Introduced programming concepts using Scratch, Python, and Code.org.
+
+- **UIN Syarif Hidayatullah Jakarta** — Assistant Lecturer / Laboratory Assistant
+  - Assisted in conducting practical laboratory sessions.
+  - Taught Database Fundamentals and guided students through technical exercises.
+
+- **Rakamin Academy** — IT Banking Training
+  - Supported technical learning activities for the Kominfo IT Banking program.
+
+- **BINAR Academy** — Full-Stack JavaScript Bootcamp Mentor
+  - Mentored students in full-stack JavaScript development.
+  - Provided technical guidance, code reviews, and project support.
+
+- **Educative.io** — GraphQL Course Instructor / Content Contributor
+  - Created educational content covering GraphQL.
+  - Covered database integration and MongoDB fundamentals.
+
+- **Coding Bee** — Coding Instructor
+  - Taught programming fundamentals to elementary school students.
+  - Introduced creative coding through Scratch and Roblox.
+
+## Professional Development & Training
+
+- **My Digital Academy — Bank Mandiri (Batch 2)**
+  - Officer Development Program (ODP) — IT Digital.
+
+- **Bank Syariah Indonesia — ODP IT Digital (Batch 3, 2023)**
+  - Participated in the IT and Digital Banking development program.
 
 ### Philosophy
 
