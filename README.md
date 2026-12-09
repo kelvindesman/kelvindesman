@@ -41,6 +41,17 @@ production: merge gates, end-to-end tests, and rules written after each real inc
 
 ## Also
 
+**Engineering Product Lead, Mindhive** (Nov 2024 to present)
+- Planned and ran the migration from end-of-life Vue 2 to Next.js 13, improving performance and SEO
+- Took the product to ISO 27001, GDPR and SOC 2 Type I compliance
+- Cut AWS cost by up to 30% (ECS and Lambda, RDS Serverless v2, scheduled shutdown of dev environments)
+- Introduced product metrics: NPS, session replay and observability
+
+**Fractional CTO / tech advisor, Contra freelance** (Dec 2024 to present). I help founders define MVPs and build
+them. Clients include Institut Teknologi Indonesia (student admissions on Next.js, Cloudflare Workers and D1),
+DreamGravity (career planner, Vue 2 to Next.js 14 rebuild), Vestifarm (agriculture investment) and Rumbaka
+(logistics and inventory).
+
 **Full Stack Engineer, Yuki Tera Akselerasi** (part-time, seasonal). An Indonesian software agency where I build
 client projects end to end.
 
