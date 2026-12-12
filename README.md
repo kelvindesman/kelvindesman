@@ -1,5 +1,7 @@
 # Kelvin Desman
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=kelvindesman&theme=0)](https://git-wrapped.com/profiles/kelvindesman)
+
 **AI-native full-stack engineer · Jakarta (UTC+7) · open to remote roles**
 
 I build and run production products end to end with Claude Code as my daily pair. Over nine months I shipped
